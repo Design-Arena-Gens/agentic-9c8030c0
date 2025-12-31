@@ -1,0 +1,36 @@
+{
+  "name": "codex-project-9c8030c0-d9f6-4659-802b-c50f63e1a633",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.17.0",
+    "dayjs": "^1.11.19",
+    "next": "16.1.1",
+    "nodemailer": "^7.0.12",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "swr": "^2.3.8",
+    "twilio": "^5.11.1",
+    "zod": "^4.3.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^7.0.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.1",
+    "prisma": "^5.17.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
